@@ -31,7 +31,7 @@ st.set_page_config(
 st.markdown("""
 <style>
     .main-header {
-        font-size: 3rem;
+        font-size: 2rem;
         color: #2E7D32;
         text-align: center;
         margin-bottom: 1rem;
