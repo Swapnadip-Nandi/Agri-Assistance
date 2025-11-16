@@ -1,0 +1,55 @@
+version: '3.8'
+
+services:
+  agriassist:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agriassist
+    env_file:
+      - .env
+    volumes:
+      # Mount logs directory
+      - ./logs:/app/logs
+      # Mount data directory for persistence
+      - ./data:/app/data
+      # Mount source for development (optional)
+      # - ./src:/app/src
+    ports:
+      # Expose ports if adding web interface
+      - "8000:8000"
+    restart: unless-stopped
+    networks:
+      - agriassist-network
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys; sys.exit(0)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    command: >
+      sh -c "
+      python initialize.py &&
+      python examples.py
+      "
+
+  # Optional: Add Chroma DB container for production
+  # chromadb:
+  #   image: ghcr.io/chroma-core/chroma:latest
+  #   container_name: agriassist-chroma
+  #   volumes:
+  #     - ./data/chroma:/chroma/chroma
+  #   environment:
+  #     - IS_PERSISTENT=TRUE
+  #   ports:
+  #     - "8001:8000"
+  #   networks:
+  #     - agriassist-network
+
+networks:
+  agriassist-network:
+    driver: bridge
+
+volumes:
+  logs:
+  data:

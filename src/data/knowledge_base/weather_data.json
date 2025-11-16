@@ -1,0 +1,169 @@
+{
+  "weather_patterns": [
+    {
+      "id": "weather_001",
+      "season": "Monsoon (Kharif)",
+      "months": ["June", "July", "August", "September"],
+      "characteristics": {
+        "rainfall_mm": [600, 1200],
+        "temperature_celsius": [25, 35],
+        "humidity_percent": [70, 90],
+        "wind_speed_kmph": [10, 25]
+      },
+      "suitable_crops": ["rice", "maize", "cotton", "soybean", "groundnut"],
+      "agricultural_activities": [
+        "Land preparation for kharif crops",
+        "Sowing of rain-fed crops",
+        "Transplanting rice seedlings",
+        "Pest and disease management"
+      ],
+      "precautions": [
+        "Ensure proper drainage in fields",
+        "Monitor for fungal diseases",
+        "Protect crops from heavy rainfall damage",
+        "Watch for pest outbreaks"
+      ],
+      "source": "India Meteorological Department",
+      "citation_url": "https://www.imd.gov.in"
+    },
+    {
+      "id": "weather_002",
+      "season": "Post-Monsoon",
+      "months": ["October", "November"],
+      "characteristics": {
+        "rainfall_mm": [100, 300],
+        "temperature_celsius": [20, 30],
+        "humidity_percent": [50, 70],
+        "wind_speed_kmph": [5, 15]
+      },
+      "suitable_crops": ["cotton", "maize", "vegetables"],
+      "agricultural_activities": [
+        "Harvesting kharif crops",
+        "Land preparation for rabi crops",
+        "Sowing of early rabi crops",
+        "Post-harvest management"
+      ],
+      "precautions": [
+        "Timely harvesting to avoid cyclone damage",
+        "Proper storage of harvested produce",
+        "Prepare for winter crop sowing"
+      ],
+      "source": "India Meteorological Department",
+      "citation_url": "https://www.imd.gov.in"
+    },
+    {
+      "id": "weather_003",
+      "season": "Winter (Rabi)",
+      "months": ["December", "January", "February"],
+      "characteristics": {
+        "rainfall_mm": [10, 100],
+        "temperature_celsius": [10, 25],
+        "humidity_percent": [40, 60],
+        "wind_speed_kmph": [5, 20]
+      },
+      "suitable_crops": ["wheat", "mustard", "chickpea", "potato", "sugarcane"],
+      "agricultural_activities": [
+        "Sowing of rabi crops",
+        "Irrigation management",
+        "Fertilizer application",
+        "Weed control"
+      ],
+      "precautions": [
+        "Protect crops from frost damage",
+        "Ensure adequate irrigation",
+        "Monitor for aphid and powdery mildew",
+        "Fog may delay crop maturity"
+      ],
+      "source": "India Meteorological Department",
+      "citation_url": "https://www.imd.gov.in"
+    },
+    {
+      "id": "weather_004",
+      "season": "Summer (Zaid)",
+      "months": ["March", "April", "May"],
+      "characteristics": {
+        "rainfall_mm": [20, 150],
+        "temperature_celsius": [25, 45],
+        "humidity_percent": [30, 50],
+        "wind_speed_kmph": [10, 30]
+      },
+      "suitable_crops": ["watermelon", "muskmelon", "cucumber", "fodder_crops"],
+      "agricultural_activities": [
+        "Harvesting rabi crops",
+        "Sowing summer crops with irrigation",
+        "Mulching to conserve moisture",
+        "Preparation for monsoon"
+      ],
+      "precautions": [
+        "Ensure sufficient irrigation",
+        "Protect crops from heat stress",
+        "Use mulching techniques",
+        "Watch for water scarcity"
+      ],
+      "source": "India Meteorological Department",
+      "citation_url": "https://www.imd.gov.in"
+    }
+  ],
+  "extreme_weather_advisories": {
+    "heavy_rainfall": {
+      "threshold_mm": 115,
+      "duration_hours": 24,
+      "actions": [
+        "Ensure field drainage",
+        "Postpone fertilizer/pesticide application",
+        "Harvest mature crops immediately",
+        "Protect livestock and stored grain"
+      ]
+    },
+    "drought": {
+      "rainfall_deficit_percent": 50,
+      "actions": [
+        "Adopt water conservation techniques",
+        "Switch to drought-resistant varieties",
+        "Apply mulching",
+        "Use drip irrigation if available"
+      ]
+    },
+    "heatwave": {
+      "temperature_threshold_celsius": 40,
+      "actions": [
+        "Increase irrigation frequency",
+        "Apply light irrigation during peak hours",
+        "Use shade nets for sensitive crops",
+        "Delay field operations to cooler hours"
+      ]
+    },
+    "frost": {
+      "temperature_threshold_celsius": 2,
+      "actions": [
+        "Apply light irrigation evening before",
+        "Use smoke generation in fields",
+        "Cover sensitive crops",
+        "Delay pruning operations"
+      ]
+    }
+  },
+  "irrigation_guidance": {
+    "high_water_crops": {
+      "crops": ["rice", "sugarcane", "banana"],
+      "irrigation_interval_days": [3, 5],
+      "water_requirement_mm": [1200, 2500]
+    },
+    "moderate_water_crops": {
+      "crops": ["wheat", "cotton", "maize"],
+      "irrigation_interval_days": [7, 12],
+      "water_requirement_mm": [450, 700]
+    },
+    "low_water_crops": {
+      "crops": ["sorghum", "millets", "groundnut"],
+      "irrigation_interval_days": [12, 20],
+      "water_requirement_mm": [400, 600]
+    }
+  },
+  "metadata": {
+    "last_updated": "2024-11-15",
+    "source": "India Meteorological Department and ICAR",
+    "version": "1.0",
+    "coverage": "Pan-India agricultural weather guidance"
+  }
+}

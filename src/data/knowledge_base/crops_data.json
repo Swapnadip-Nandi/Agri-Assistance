@@ -1,0 +1,160 @@
+{
+  "crops": [
+    {
+      "id": "crop_001",
+      "name": "Rice (Paddy)",
+      "hindi_name": "धान",
+      "soil_requirements": {
+        "ph_range": [5.5, 7.0],
+        "type": ["clayey", "loamy"],
+        "organic_matter_percent": [1.5, 3.0]
+      },
+      "climate_requirements": {
+        "temperature_celsius": [20, 35],
+        "rainfall_mm_annual": [1200, 2500],
+        "humidity_percent": [60, 80]
+      },
+      "season": "Kharif",
+      "growing_period_days": [120, 150],
+      "water_requirement": "high",
+      "suitable_regions": ["Punjab", "Haryana", "Uttar Pradesh", "West Bengal", "Andhra Pradesh"],
+      "recommended_fertilizer": {
+        "npk_ratio": "60:30:30",
+        "application_timing": ["basal", "tillering", "panicle_initiation"]
+      },
+      "source": "ICAR - Indian Institute of Rice Research",
+      "citation_url": "https://www.iirr.org"
+    },
+    {
+      "id": "crop_002",
+      "name": "Wheat",
+      "hindi_name": "गेहूं",
+      "soil_requirements": {
+        "ph_range": [6.0, 7.5],
+        "type": ["loamy", "clayey_loam"],
+        "organic_matter_percent": [1.0, 2.5]
+      },
+      "climate_requirements": {
+        "temperature_celsius": [10, 25],
+        "rainfall_mm_annual": [500, 1000],
+        "humidity_percent": [40, 60]
+      },
+      "season": "Rabi",
+      "growing_period_days": [110, 130],
+      "water_requirement": "moderate",
+      "suitable_regions": ["Punjab", "Haryana", "Uttar Pradesh", "Madhya Pradesh", "Rajasthan"],
+      "recommended_fertilizer": {
+        "npk_ratio": "120:60:40",
+        "application_timing": ["sowing", "crown_root_initiation", "jointing"]
+      },
+      "source": "ICAR - Indian Institute of Wheat and Barley Research",
+      "citation_url": "https://www.iiwbr.org"
+    },
+    {
+      "id": "crop_003",
+      "name": "Maize (Corn)",
+      "hindi_name": "मक्का",
+      "soil_requirements": {
+        "ph_range": [5.5, 7.5],
+        "type": ["loamy", "sandy_loam"],
+        "organic_matter_percent": [1.5, 3.0]
+      },
+      "climate_requirements": {
+        "temperature_celsius": [21, 27],
+        "rainfall_mm_annual": [600, 1200],
+        "humidity_percent": [50, 70]
+      },
+      "season": "Kharif",
+      "growing_period_days": [80, 110],
+      "water_requirement": "moderate",
+      "suitable_regions": ["Karnataka", "Madhya Pradesh", "Bihar", "Rajasthan", "Uttar Pradesh"],
+      "recommended_fertilizer": {
+        "npk_ratio": "120:60:40",
+        "application_timing": ["basal", "knee_high", "tasseling"]
+      },
+      "source": "ICAR - Indian Institute of Maize Research",
+      "citation_url": "https://www.iimr.org"
+    },
+    {
+      "id": "crop_004",
+      "name": "Cotton",
+      "hindi_name": "कपास",
+      "soil_requirements": {
+        "ph_range": [6.0, 8.0],
+        "type": ["black_soil", "alluvial", "sandy_loam"],
+        "organic_matter_percent": [1.0, 2.0]
+      },
+      "climate_requirements": {
+        "temperature_celsius": [21, 30],
+        "rainfall_mm_annual": [500, 1000],
+        "humidity_percent": [50, 70]
+      },
+      "season": "Kharif",
+      "growing_period_days": [150, 180],
+      "water_requirement": "moderate",
+      "suitable_regions": ["Gujarat", "Maharashtra", "Telangana", "Andhra Pradesh", "Haryana"],
+      "recommended_fertilizer": {
+        "npk_ratio": "80:40:40",
+        "application_timing": ["sowing", "squaring", "flowering"]
+      },
+      "source": "ICAR - Central Institute for Cotton Research",
+      "citation_url": "https://www.cicr.org.in"
+    },
+    {
+      "id": "crop_005",
+      "name": "Sugarcane",
+      "hindi_name": "गन्ना",
+      "soil_requirements": {
+        "ph_range": [6.0, 7.5],
+        "type": ["loamy", "clayey_loam"],
+        "organic_matter_percent": [2.0, 3.5]
+      },
+      "climate_requirements": {
+        "temperature_celsius": [20, 35],
+        "rainfall_mm_annual": [1000, 1500],
+        "humidity_percent": [60, 80]
+      },
+      "season": "Year-round",
+      "growing_period_days": [300, 365],
+      "water_requirement": "high",
+      "suitable_regions": ["Uttar Pradesh", "Maharashtra", "Karnataka", "Tamil Nadu", "Andhra Pradesh"],
+      "recommended_fertilizer": {
+        "npk_ratio": "150:60:60",
+        "application_timing": ["planting", "tillering", "grand_growth"]
+      },
+      "source": "ICAR - Sugarcane Breeding Institute",
+      "citation_url": "https://www.sugarcane.res.in"
+    },
+    {
+      "id": "crop_006",
+      "name": "Soybean",
+      "hindi_name": "सोयाबीन",
+      "soil_requirements": {
+        "ph_range": [6.0, 7.5],
+        "type": ["loamy", "sandy_loam", "black_soil"],
+        "organic_matter_percent": [1.5, 3.0]
+      },
+      "climate_requirements": {
+        "temperature_celsius": [20, 30],
+        "rainfall_mm_annual": [500, 900],
+        "humidity_percent": [60, 75]
+      },
+      "season": "Kharif",
+      "growing_period_days": [90, 120],
+      "water_requirement": "moderate",
+      "suitable_regions": ["Madhya Pradesh", "Maharashtra", "Rajasthan", "Karnataka"],
+      "recommended_fertilizer": {
+        "npk_ratio": "30:60:40",
+        "application_timing": ["sowing", "flowering"]
+      },
+      "source": "ICAR - Indian Institute of Soybean Research",
+      "citation_url": "https://www.icar.org.in"
+    }
+  ],
+  "metadata": {
+    "last_updated": "2024-11-15",
+    "source": "ICAR Agricultural Research Institutes",
+    "version": "1.0",
+    "total_crops": 6
+  }
+}

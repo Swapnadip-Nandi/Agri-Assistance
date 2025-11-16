@@ -1,0 +1,178 @@
+{
+  "market_data": [
+    {
+      "id": "market_001",
+      "crop": "Rice (Paddy)",
+      "hindi_name": "धान",
+      "regions": [
+        {
+          "state": "Punjab",
+          "mandi": "Ludhiana",
+          "min_price_per_quintal": 1800,
+          "max_price_per_quintal": 2100,
+          "modal_price_per_quintal": 1940,
+          "date": "2024-11-10"
+        },
+        {
+          "state": "Haryana",
+          "mandi": "Karnal",
+          "min_price_per_quintal": 1850,
+          "max_price_per_quintal": 2050,
+          "modal_price_per_quintal": 1925,
+          "date": "2024-11-10"
+        }
+      ],
+      "msp_2024": {
+        "price_per_quintal": 2183,
+        "variety": "Common Grade",
+        "source": "Commission for Agricultural Costs and Prices (CACP)"
+      },
+      "price_trend": "stable",
+      "demand": "high",
+      "source": "Agmarknet - Government of India",
+      "citation_url": "https://www.agmarknet.gov.in"
+    },
+    {
+      "id": "market_002",
+      "crop": "Wheat",
+      "hindi_name": "गेहूं",
+      "regions": [
+        {
+          "state": "Uttar Pradesh",
+          "mandi": "Meerut",
+          "min_price_per_quintal": 2000,
+          "max_price_per_quintal": 2300,
+          "modal_price_per_quintal": 2125,
+          "date": "2024-11-10"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "mandi": "Indore",
+          "min_price_per_quintal": 2050,
+          "max_price_per_quintal": 2275,
+          "modal_price_per_quintal": 2150,
+          "date": "2024-11-10"
+        }
+      ],
+      "msp_2024": {
+        "price_per_quintal": 2275,
+        "variety": "Common Grade",
+        "source": "Commission for Agricultural Costs and Prices (CACP)"
+      },
+      "price_trend": "increasing",
+      "demand": "high",
+      "source": "Agmarknet - Government of India",
+      "citation_url": "https://www.agmarknet.gov.in"
+    },
+    {
+      "id": "market_003",
+      "crop": "Cotton",
+      "hindi_name": "कपास",
+      "regions": [
+        {
+          "state": "Gujarat",
+          "mandi": "Rajkot",
+          "min_price_per_quintal": 6000,
+          "max_price_per_quintal": 7200,
+          "modal_price_per_quintal": 6500,
+          "date": "2024-11-10"
+        },
+        {
+          "state": "Maharashtra",
+          "mandi": "Akola",
+          "min_price_per_quintal": 5800,
+          "max_price_per_quintal": 6900,
+          "modal_price_per_quintal": 6400,
+          "date": "2024-11-10"
+        }
+      ],
+      "msp_2024": {
+        "price_per_quintal": 7020,
+        "variety": "Medium Staple",
+        "source": "Commission for Agricultural Costs and Prices (CACP)"
+      },
+      "price_trend": "stable",
+      "demand": "moderate",
+      "source": "Agmarknet - Government of India",
+      "citation_url": "https://www.agmarknet.gov.in"
+    },
+    {
+      "id": "market_004",
+      "crop": "Soybean",
+      "hindi_name": "सोयाबीन",
+      "regions": [
+        {
+          "state": "Madhya Pradesh",
+          "mandi": "Indore",
+          "min_price_per_quintal": 4200,
+          "max_price_per_quintal": 4800,
+          "modal_price_per_quintal": 4500,
+          "date": "2024-11-10"
+        },
+        {
+          "state": "Maharashtra",
+          "mandi": "Latur",
+          "min_price_per_quintal": 4100,
+          "max_price_per_quintal": 4700,
+          "modal_price_per_quintal": 4400,
+          "date": "2024-11-10"
+        }
+      ],
+      "msp_2024": {
+        "price_per_quintal": 4600,
+        "variety": "Yellow",
+        "source": "Commission for Agricultural Costs and Prices (CACP)"
+      },
+      "price_trend": "decreasing",
+      "demand": "moderate",
+      "source": "Agmarknet - Government of India",
+      "citation_url": "https://www.agmarknet.gov.in"
+    }
+  ],
+  "price_factors": {
+    "factors_affecting_prices": [
+      "Seasonal supply and demand",
+      "Quality of produce",
+      "Government procurement policies",
+      "International market prices",
+      "Weather conditions",
+      "Transportation costs",
+      "Storage facilities availability"
+    ],
+    "best_selling_time": {
+      "rice": "November to January",
+      "wheat": "April to June",
+      "cotton": "November to February",
+      "soybean": "October to December"
+    }
+  },
+  "government_schemes": [
+    {
+      "scheme_name": "Minimum Support Price (MSP)",
+      "description": "Government guarantees minimum price for notified crops",
+      "eligible_crops": ["rice", "wheat", "cotton", "sugarcane", "pulses", "oilseeds"],
+      "implementing_agency": "Food Corporation of India (FCI) and State Agencies",
+      "source": "Ministry of Agriculture and Farmers Welfare",
+      "citation_url": "https://www.agricoop.gov.in"
+    },
+    {
+      "scheme_name": "e-NAM (National Agriculture Market)",
+      "description": "Online trading platform for agricultural commodities",
+      "benefits": [
+        "Better price discovery",
+        "Transparent auction process",
+        "Direct payment to farmers",
+        "Access to more buyers"
+      ],
+      "website": "https://www.enam.gov.in",
+      "source": "Ministry of Agriculture and Farmers Welfare",
+      "citation_url": "https://www.enam.gov.in"
+    }
+  ],
+  "metadata": {
+    "last_updated": "2024-11-10",
+    "source": "Agmarknet and CACP",
+    "version": "1.0",
+    "note": "Prices are indicative and may vary by quality, variety, and location"
+  }
+}

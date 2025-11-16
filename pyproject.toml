@@ -1,0 +1,50 @@
+[tool.poetry]
+name = "agriassist"
+version = "0.1.0"
+description = "AgriAssist: A Reliable Multi-Agent System for Farmers using Google ADK and LangGraph"
+authors = ["AgriAssist Team"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+google-generativeai = "^0.8.3"
+google-genai = "^1.0.0"
+langgraph = "^0.2.45"
+langchain = "^0.3.7"
+langchain-google-genai = "^2.0.5"
+langchain-community = "^0.3.7"
+langchain-chroma = "^0.1.4"
+sentence-transformers = "^3.3.1"
+transformers = "^4.46.3"
+torch = "^2.5.1"
+pydantic = "^2.10.3"
+python-dotenv = "^1.0.1"
+fastapi = "^0.115.6"
+uvicorn = "^0.34.0"
+rich = "^13.9.4"
+pyyaml = "^6.0.2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.4"
+black = "^24.10.0"
+ruff = "^0.8.4"
+mypy = "^1.13.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 100
+target-version = ['py311']
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true

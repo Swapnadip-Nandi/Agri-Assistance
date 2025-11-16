@@ -1,0 +1,178 @@
+{
+  "fertilizers": [
+    {
+      "id": "fert_001",
+      "name": "Urea",
+      "hindi_name": "यूरिया",
+      "type": "nitrogenous",
+      "composition": {
+        "nitrogen_percent": 46,
+        "phosphorus_percent": 0,
+        "potassium_percent": 0
+      },
+      "suitable_for_crops": ["rice", "wheat", "maize", "sugarcane"],
+      "application_rate_kg_per_hectare": [120, 200],
+      "application_method": "top_dressing",
+      "timing": ["tillering", "panicle_initiation"],
+      "precautions": [
+        "Do not apply on waterlogged soil",
+        "Apply in split doses for better efficiency",
+        "Avoid direct contact with seeds"
+      ],
+      "source": "Fertilizer Association of India",
+      "citation_url": "https://www.faidelhi.org"
+    },
+    {
+      "id": "fert_002",
+      "name": "DAP (Di-Ammonium Phosphate)",
+      "hindi_name": "डीएपी",
+      "type": "phosphatic",
+      "composition": {
+        "nitrogen_percent": 18,
+        "phosphorus_percent": 46,
+        "potassium_percent": 0
+      },
+      "suitable_for_crops": ["wheat", "rice", "cotton", "maize", "soybean"],
+      "application_rate_kg_per_hectare": [100, 150],
+      "application_method": "basal",
+      "timing": ["sowing", "planting"],
+      "precautions": [
+        "Apply at the time of sowing for best results",
+        "Can be mixed with other fertilizers",
+        "Store in dry place"
+      ],
+      "source": "Indian Farmers Fertilizer Cooperative Limited (IFFCO)",
+      "citation_url": "https://www.iffco.in"
+    },
+    {
+      "id": "fert_003",
+      "name": "MOP (Muriate of Potash)",
+      "hindi_name": "पोटाश",
+      "type": "potassic",
+      "composition": {
+        "nitrogen_percent": 0,
+        "phosphorus_percent": 0,
+        "potassium_percent": 60
+      },
+      "suitable_for_crops": ["rice", "wheat", "cotton", "sugarcane", "potato"],
+      "application_rate_kg_per_hectare": [40, 80],
+      "application_method": "basal_and_top_dressing",
+      "timing": ["sowing", "flowering"],
+      "precautions": [
+        "Avoid excessive application",
+        "Can cause soil salinity if overused",
+        "Best results when applied with organic matter"
+      ],
+      "source": "Potash and Phosphate Corporation of India",
+      "citation_url": "https://www.ppci.in"
+    },
+    {
+      "id": "fert_004",
+      "name": "NPK Complex (19:19:19)",
+      "hindi_name": "एनपीके कॉम्प्लेक्स",
+      "type": "complex",
+      "composition": {
+        "nitrogen_percent": 19,
+        "phosphorus_percent": 19,
+        "potassium_percent": 19
+      },
+      "suitable_for_crops": ["vegetables", "fruits", "cereals", "pulses"],
+      "application_rate_kg_per_hectare": [100, 200],
+      "application_method": "basal_and_foliar",
+      "timing": ["sowing", "vegetative_growth"],
+      "precautions": [
+        "Balanced nutrition for all crops",
+        "Can be applied through drip irrigation",
+        "Suitable for deficient soils"
+      ],
+      "source": "ICAR - Indian Institute of Soil Science",
+      "citation_url": "https://www.iiss.in"
+    },
+    {
+      "id": "fert_005",
+      "name": "Vermicompost",
+      "hindi_name": "वर्मीकम्पोस्ट",
+      "type": "organic",
+      "composition": {
+        "nitrogen_percent": 1.5,
+        "phosphorus_percent": 1.0,
+        "potassium_percent": 1.5,
+        "organic_carbon_percent": 12
+      },
+      "suitable_for_crops": ["all_crops", "vegetables", "fruits"],
+      "application_rate_kg_per_hectare": [2000, 5000],
+      "application_method": "basal",
+      "timing": ["land_preparation", "sowing"],
+      "benefits": [
+        "Improves soil structure",
+        "Increases microbial activity",
+        "Enhances water retention",
+        "Provides slow-release nutrients"
+      ],
+      "precautions": [
+        "Use well-decomposed compost",
+        "Can be used in combination with chemical fertilizers"
+      ],
+      "source": "National Centre for Organic Farming",
+      "citation_url": "https://www.ncof.dacnet.nic.in"
+    },
+    {
+      "id": "fert_006",
+      "name": "Zinc Sulphate",
+      "hindi_name": "जिंक सल्फेट",
+      "type": "micronutrient",
+      "composition": {
+        "zinc_percent": 21,
+        "sulphur_percent": 10
+      },
+      "suitable_for_crops": ["rice", "wheat", "maize", "cotton"],
+      "application_rate_kg_per_hectare": [10, 25],
+      "application_method": "basal_and_foliar",
+      "timing": ["sowing", "deficiency_symptoms"],
+      "deficiency_symptoms": [
+        "Chlorosis of young leaves",
+        "Short internodes",
+        "Delayed maturity",
+        "Reduced yield"
+      ],
+      "precautions": [
+        "Do not apply with phosphatic fertilizers simultaneously",
+        "Foliar spray effective for quick correction"
+      ],
+      "source": "ICAR - Indian Institute of Soil Science",
+      "citation_url": "https://www.iiss.in"
+    }
+  ],
+  "soil_recommendations": {
+    "acidic_soil": {
+      "ph_range": [4.5, 6.0],
+      "recommendations": [
+        "Apply lime to increase pH",
+        "Use ammonium-based fertilizers",
+        "Add organic matter regularly"
+      ]
+    },
+    "neutral_soil": {
+      "ph_range": [6.0, 7.5],
+      "recommendations": [
+        "Balanced NPK application",
+        "Regular soil testing recommended",
+        "Maintain organic matter content"
+      ]
+    },
+    "alkaline_soil": {
+      "ph_range": [7.5, 9.0],
+      "recommendations": [
+        "Apply gypsum to reduce pH",
+        "Use acidic fertilizers like ammonium sulphate",
+        "Incorporate organic matter"
+      ]
+    }
+  },
+  "metadata": {
+    "last_updated": "2024-11-15",
+    "source": "ICAR Soil Science Institutes and Fertilizer Associations",
+    "version": "1.0",
+    "total_fertilizers": 6
+  }
+}
